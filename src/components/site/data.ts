@@ -19,8 +19,8 @@ export const BRAND = {
 // ============================================================
 
 // TODO: Ganti dengan nomor WA asli Naragan
-export const WHATSAPP_NUMBER = "6285XXXXXXXXXX";
-export const PHONE_DISPLAY = "0851-XXXX-XXXX";
+export const WHATSAPP_NUMBER = "6289677374440";
+export const PHONE_DISPLAY = "0896-7737-4440";
 
 export const waLink = (msg: string) =>
   `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`;
